@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/spx.dir/src/main.c.obj"
+  "CMakeFiles/spx.dir/src/main.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_args.c.obj"
+  "CMakeFiles/spx.dir/src/spx_args.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_backend.c.obj"
+  "CMakeFiles/spx.dir/src/spx_backend.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_chunk.c.obj"
+  "CMakeFiles/spx.dir/src/spx_chunk.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_cli.c.obj"
+  "CMakeFiles/spx.dir/src/spx_cli.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_image.c.obj"
+  "CMakeFiles/spx.dir/src/spx_image.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_image_stb.c.obj"
+  "CMakeFiles/spx.dir/src/spx_image_stb.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_parse_utils.c.obj"
+  "CMakeFiles/spx.dir/src/spx_parse_utils.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_paths.c.obj"
+  "CMakeFiles/spx.dir/src/spx_paths.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_preview.c.obj"
+  "CMakeFiles/spx.dir/src/spx_preview.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_process.c.obj"
+  "CMakeFiles/spx.dir/src/spx_process.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_rotation.c.obj"
+  "CMakeFiles/spx.dir/src/spx_rotation.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_runtime.c.obj"
+  "CMakeFiles/spx.dir/src/spx_runtime.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_video.c.obj"
+  "CMakeFiles/spx.dir/src/spx_video.c.obj.d"
+  "CMakeFiles/spx.dir/src/spx_workers.c.obj"
+  "CMakeFiles/spx.dir/src/spx_workers.c.obj.d"
+  "libspx.dll.a"
+  "spx.exe"
+  "spx.exe.manifest"
+  "spx.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/spx.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

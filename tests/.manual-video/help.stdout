@@ -1,0 +1,11 @@
+Usage: ./spx <enc|dec> <input> <output> <seed> [block]
+       ./spx <enc|dec> <input> <output> <seed> [block] --offset <n> --length <n>
+       ./spx <enc|dec> <input> <output> <seed> [block] [options]
+       ./spx --image <input> <output.png> [cell]
+       ./spx --video <input> <output.mp4> [cell]
+Options: --offset <n> --length <n> --dry-run --manifest <path>
+       ./spx <help|-h|--help>
+       ./spx <version|--version>
+       ./spx <info|--info>
+Example: ./spx enc video.mp4 video.spx 1071 4096
+Backend: single-thread (1 thread)

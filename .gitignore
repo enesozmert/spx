@@ -1,0 +1,14 @@
+build/
+obj/
+tests/.build/
+tests/.bench/
+tests/.tmp/
+spx
+spx.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib

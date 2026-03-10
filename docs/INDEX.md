@@ -1,0 +1,70 @@
+# SPX Docs Index
+
+Bu klasor proje kararlarini ve uygulama adimlarini takip etmek icin
+olusturuldu.
+
+- `01_tasks.md`: backlog, hedefler ve teslim parcasi.
+- `02_workflow.md`: is akisi ve calisma prensibi.
+- `03_architecture.md`: klasor yapisi ve moduler tasarim.
+- `04_build_and_portability.md`: Makefile, CMake ve platform notlari.
+- `05_worklog.md`: bu oturumda yapilan islerin kaydi.
+- `06_testing.md`: test stratejisi, test runner ve kapsama matrisi.
+- `07_test_results.md`: gercek Arch container test kosusu sonuclari.
+- `08_readme_alignment.md`: README hedefinin guvenli proje kapsamina cevrimi.
+- `09_tdd_iteration_01.md`: README baglaminda ilk test-first genisletme turu.
+- `10_implementation_iteration_01.md`: ilk ana kod iyilestirme turu.
+- `11_implementation_results_01.md`: ilk ana kod turunun sonucu ve dogrulama.
+- `12_implementation_iteration_02.md`: ikinci kod turunun hedefleri.
+- `13_implementation_results_02.md`: ikinci kod turunun sonucu ve dogrulama.
+- `14_implementation_iteration_03.md`: ucuncu kod turunun hedefleri.
+- `15_implementation_results_03.md`: ucuncu kod turunun sonucu ve dogrulama.
+- `16_manual_test_session_01.md`: manuel CLI ve roundtrip test oturumu.
+- `17_range_mode_tdd.md`: guvenli range mode icin test-first plan.
+- `18_range_mode_results.md`: guvenli range mode implementasyon sonucu.
+- `19_manual_test_session_02.md`: range mode icin manuel test oturumu.
+- `20_preview_manifest_tdd.md`: dry-run ve manifest icin test-first plan.
+- `21_preview_manifest_results.md`: dry-run ve manifest implementasyon sonucu.
+- `22_manual_test_session_03.md`: dry-run ve manifest manuel test oturumu.
+- `23_readme_realignment.md`: README'nin gercek kapsamla yeniden yazimi.
+- `24_format_aware_scope.md`: format-aware guvenli genisleme kapsam notu.
+- `25_format_aware_tasks.md`: format-aware adapter backlog ve fazlar.
+- `26_format_aware_test_strategy.md`: format-aware adapterlar icin TDD plani.
+- `27_bmp_adapter_tdd.md`: BMP pilot adapter icin test-first plan.
+- `28_bmp_adapter_results.md`: BMP pilot adapter implementasyon sonucu.
+- `29_manual_test_session_04.md`: BMP pilot adapter manuel test oturumu.
+- `30_windows_mingw_fix.md`: Windows MinGW build hatasi ve duzeltme kaydi.
+- `31_readme_user_manual_update.md`: README ve USERMANUEL guncelleme kaydi.
+- `USERMANUEL.md`: son-kullanici odakli kullanim kilavuzu.
+- `32_image_mode_tdd.md`: `spx --image` entegrasyonu icin test-first plan.
+- `33_image_mode_results.md`: `spx --image` implementasyon sonucu.
+- `34_manual_test_session_05.md`: image mode manuel test oturumu.
+- `35_video_mode_tdd.md`: `spx --video` entegrasyonu icin test-first plan.
+- `36_video_mode_results.md`: `spx --video` implementasyon sonucu.
+- `37_manual_test_session_06.md`: video mode manuel test oturumu.
+- `38_video_mode_docs_sync.md`: README, USERMANUEL ve portability notlarinin video mode ile senkronu.
+- `39_local_manual_test_session_07.md`: Windows MinGW lokal build ve manuel smoke test oturumu.
+- `40_image_output_formats_tdd.md`: `--image` output extension destegi icin test-first plan.
+- `41_image_output_formats_results.md`: `--image` output extension genisletme sonucu.
+- `42_manual_test_session_08.md`: lokal BMP/JPEG image output manuel dogrulamasi.
+- `43_video_output_formats_tdd.md`: `--video` output extension destegi icin test-first plan.
+- `44_video_output_formats_results.md`: `--video` output extension genisletme sonucu.
+- `45_manual_test_session_09.md`: MKV/MOV video output manuel dogrulamasi.
+- `46_benchmark_scope.md`: benchmark fazinin kapsam ve basari olcutleri.
+- `47_benchmark_tasks.md`: benchmark backlog ve faz parcasi.
+- `48_benchmark_methodology.md`: benchmark workload ve olcum stratejisi.
+- `49_benchmark_baseline_results.md`: benchmark baseline olcumleri ve ilk analiz.
+- `50_benchmark_optimization_iteration_01.md`: benchmark kaynakli performans duzeltmesi.
+- `51_benchmark_optimization_results_01.md`: benchmark sonrasi yeniden olcum ve fark analizi.
+- `52_benchmark_runner_correction.md`: Docker bind-mount kaynakli benchmark sapmasi ve runner duzeltmesi.
+- `53_benchmark_arch_results_01.md`: tam Arch benchmark matrisi ve final yorum.
+- `54_medium_article.md`: proje yolculugunu anlatan Medium taslagi.
+- `55_linkedin_post.md`: kisa ve paylasima hazir LinkedIn post taslagi.
+- `56_technical_definition.md`: projenin teknik tanimi ve sinirlari.
+- `57_linkedin_post_technical_angle.md`: teknik yaklasimi guncel ornekle anlatan LinkedIn postu.
+- `58_linkedin_post_project_purpose.md`: SPX'in ne yaptigini ve neden yapildigini anlatan LinkedIn postu.
+- `59_medium_article_update_01.md`: Medium yazisinin proje amaci ekseninde guncellenme kaydi.
+- `60_linkedin_post_comparison.md`: SPX'i benzer araclarla karsilastiran LinkedIn postu.
+- `61_linkedin_post_comparison_update_01.md`: karsilastirmali LinkedIn postunun nihai hedef ekseninde guncellenme kaydi.
+- `62_linkedin_post_market_position.md`: SPX'i piyasa muadilleriyle kisa ve net konumlandiran LinkedIn postu.
+- `63_linkedin_post_market_position_notes.md`: piyasa konumlandirma postunun kaynak ve notlari.
+- `64_user_manual_update_01.md`: USERMANUEL guncellemesinin kapsam ve sonucu.
